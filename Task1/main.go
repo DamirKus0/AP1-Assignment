@@ -6,7 +6,6 @@ import (
 )
 
 func main() {
-	fmt.Println("Hello, World!")
 	fmt.Println(fib(3))
 	fmt.Println(copyBook(7))
 	fmt.Println(copyBook(0))
